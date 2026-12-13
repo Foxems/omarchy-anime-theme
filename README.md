@@ -12,8 +12,18 @@
 </p>
 
 <p align="center">
+  <a href="assets/desktop.webp"><img src="assets/desktop.webp" width="100%" alt="Anime on an empty Omarchy desktop with the Maple wallpaper, translucent bar and original dock icons"></a><br>
+  <sub>Desktop screenshot · Maple · Original icons · 2560 × 1440</sub>
+</p>
+
+<details>
+<summary>Desktop mockup with a terminal and the optional Anime icons</summary>
+
+<p align="center">
   <img src="preview.png" width="100%" alt="Desktop mockup with Maple, a red-bordered terminal and the optional Anime dock icons">
 </p>
+
+</details>
 
 ## Install
 
@@ -66,7 +76,7 @@ It fills gaps with Omarchy's Papercraft icons and leaves an existing `anime` set
 
 ## Customize
 
-The red accent is `#ff6857`. Change it in [colors.toml](colors.toml) and [shell.toml](shell.toml), then run `omarchy theme set Anime`. If the bar looks transparent, `omarchy bar background opaque` shows the solid black bar from the preview. That preference applies to all themes.
+The red accent is `#ff6857`. Change it in [colors.toml](colors.toml) and [shell.toml](shell.toml), then run `omarchy theme set Anime`. For the solid black bar in the mockup, run `omarchy bar background opaque`. That preference applies to all themes.
 
 <details>
 <summary>Remove Anime</summary>
@@ -82,4 +92,4 @@ omarchy theme remove anime
 
 </details>
 
-<p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a> · Desktop mockup with the optional icons</sub></p>
+<p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a></sub></p>
