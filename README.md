@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Maple leaves, a red sun and a little ink on the page.</b><br>
-  A dark theme for <a href="https://omarchy.org/">Omarchy</a> with two wallpapers and a matching set of app icons.
+  A dark theme for <a href="https://omarchy.org/">Omarchy</a> with six wallpapers and a matching set of app icons.
 </p>
 
 <p align="center">
@@ -61,12 +61,27 @@ To disable it for both themes, run `bash ~/.config/omarchy/hooks/theme-set.d/fox
 
 ## Wallpapers
 
+Click a wallpaper to open it at 1920 × 1080. Run `omarchy theme bg next` to cycle through all six.
+
 <p align="center">
   <a href="backgrounds/1-maple.jpg"><img src="backgrounds/1-maple.jpg" width="49%" alt="Maple — a swordsman beneath a red maple"></a>
-  <a href="backgrounds/2-blossom.jpg"><img src="backgrounds/2-blossom.jpg" width="49%" alt="Blossom — a castle across the valley at sunset"></a>
+  <a href="backgrounds/2-blossom.jpg"><img src="backgrounds/2-blossom.jpg" width="49%" alt="Blossom — a castle across the valley at sunset"></a><br>
+  <sub>Maple · Blossom</sub>
 </p>
 
-**Maple** puts the figure in the middle of the screen. **Blossom** leaves the middle open, with the swordsman on the left and the castle on the right. Switch between them with `omarchy theme bg next`.
+<p align="center">
+  <a href="backgrounds/3-storm-crossing.jpg"><img src="backgrounds/3-storm-crossing.jpg" width="49%" alt="Storm Crossing — a courier racing across a rope bridge in a thunderstorm"></a>
+  <a href="backgrounds/4-foxfire.jpg"><img src="backgrounds/4-foxfire.jpg" width="49%" alt="Foxfire — a giant white fox above a lantern-lit shrine"></a><br>
+  <sub>Storm Crossing · Foxfire</sub>
+</p>
+
+<p align="center">
+  <a href="backgrounds/5-tide-riders.jpg"><img src="backgrounds/5-tide-riders.jpg" width="49%" alt="Tide Riders — a red sail beneath a towering wave"></a>
+  <a href="backgrounds/6-winter-duet.jpg"><img src="backgrounds/6-winter-duet.jpg" width="49%" alt="Winter Duet — a runner leaping between snow-covered rooftops"></a><br>
+  <sub>Tide Riders · Winter Duet</sub>
+</p>
+
+**Maple** puts the figure in the middle of the screen. **Blossom** leaves the middle open, with the swordsman on the left and the castle on the right.
 
 ## Icons
 
