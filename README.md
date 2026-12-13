@@ -12,9 +12,19 @@
 </p>
 
 <p align="center">
+  <a href="assets/session.webp"><img src="assets/session.webp" width="100%" alt="Anime with Fastfetch in Foot and the red and gold palette open in Neovim against the Maple wallpaper"></a><br>
+  <sub>Maple · Fastfetch in Foot · Neovim with color swatches</sub>
+</p>
+
+<details>
+<summary>Clean desktop with the original icons</summary>
+
+<p align="center">
   <a href="assets/desktop.webp"><img src="assets/desktop.webp" width="100%" alt="Anime on an empty Omarchy desktop with the Maple wallpaper, translucent bar and original dock icons"></a><br>
   <sub>Desktop screenshot · Maple · Original icons · 2560 × 1440</sub>
 </p>
+
+</details>
 
 <details>
 <summary>Desktop mockup with a terminal and the optional Anime icons</summary>
@@ -93,3 +103,7 @@ omarchy theme remove anime
 </details>
 
 <p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a></sub></p>
+
+## License
+
+[MIT License](LICENSE) · Copyright © 2026 Foxems
