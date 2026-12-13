@@ -24,6 +24,19 @@ omarchy theme install https://github.com/Foxems/omarchy-anime-theme.git
 Tested on Omarchy 4.6.1. This applies **Maple** and keeps your current icons.
 Back up any edits to an existing `anime` theme first. Omarchy replaces that folder when it installs.
 
+### Fastfetch
+
+For a maple-red logo and warm section labels, install the [Fastfetch hook](foxems-fastfetch) once:
+
+```sh
+bash ~/.config/omarchy/themes/anime/foxems-fastfetch --install
+```
+
+Run `fastfetch` again to see the change. The same hook supports Manga Panel.
+It leaves personal configs alone and switches back to stock on other themes.
+While active, Omarchy's About window uses the stock English layout without the animated highlight.
+To disable it for both themes, run `bash ~/.config/omarchy/hooks/theme-set.d/foxems-fastfetch --uninstall`.
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Wallpapers

@@ -1,0 +1,81 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+state="${HOME:?}/.local/state/omarchy"
+config="${XDG_CONFIG_HOME:-$HOME/.config}/fastfetch/config.jsonc"
+generated="$state/foxems-fastfetch.jsonc"
+hook="$HOME/.config/omarchy/hooks/theme-set.d/foxems-fastfetch"
+
+mkdir -p "$state"
+exec 9>"$state/.foxems-fastfetch.lock"
+flock 9
+
+# Never replace a personal config, including a dangling symlink.
+ours=false
+if [[ $(readlink -- "$config" || :) == "$generated" ]]; then
+  ours=true
+fi
+
+if [[ ${1:-} == --uninstall ]]; then
+  if [[ -f $hook ]] && cmp -s "$0" "$hook"; then
+    unlink "$hook"
+  fi
+  if $ours; then unlink "$config"; fi
+  exit 0
+fi
+
+if ! $ours && [[ -e $config || -L $config ]]; then
+  if [[ ${1:-} == --install ]]; then
+    echo "Keeping your existing $config" >&2
+    exit 1
+  fi
+  exit 0
+fi
+
+if [[ ${1:-} == --install ]]; then
+  if [[ -L $hook ]] || { [[ -e $hook ]] && ! cmp -s "$0" "$hook"; }; then
+    echo "Cannot install over $hook" >&2
+    exit 1
+  fi
+  if [[ ! -e $hook ]]; then
+    omarchy hook install theme-set "$0"
+  fi
+fi
+
+# Read the active theme after locking; another switch may have overtaken us.
+case $(<"$state/current/theme.name") in
+  anime|manga-panel) ;;
+  *)
+    if $ours; then unlink "$config"; fi
+    exit 0
+    ;;
+esac
+
+tmp=$(mktemp "$state/.fastfetch.XXXXXXXX")
+trap 'rm -f -- "$tmp"' EXIT
+python3 - "$state/current/theme/colors.toml" > "$tmp" <<'PY'
+import json
+import sys
+import tomllib
+from pathlib import Path
+
+palette = tomllib.loads(Path(sys.argv[1]).read_text())
+config = json.loads(Path("/etc/fastfetch/config.jsonc").read_text())
+accent = palette["accent"]
+rgb = ";".join(map(str, bytes.fromhex(accent[1:])))
+keys = {"green": accent, "blue": palette["orange"], "magenta": palette["yellow"]}
+config["logo"]["color"]["1"] = accent
+for module in config["modules"]:
+    if not isinstance(module, dict):
+        continue
+    if module.get("keyColor") in keys:
+        module["keyColor"] = keys[module["keyColor"]]
+    if "format" in module:
+        module["format"] = module["format"].replace("{#1;32}", "{#1;38;2;" + rgb + "}")
+json.dump(config, sys.stdout, indent=2, ensure_ascii=False)
+PY
+mv -T "$tmp" "$generated"
+if ! $ours; then
+  mkdir -p "$(dirname "$config")"
+  ln -sT "$generated" "$config"
+fi
