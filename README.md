@@ -1,0 +1,72 @@
+<p align="center">
+  <img src="assets/hero.webp" width="100%" alt="Anime — an Omarchy theme by Foxems">
+</p>
+
+<p align="center">
+  <b>Maple leaves, a red sun and a little ink on the page.</b><br>
+  A dark theme for <a href="https://omarchy.org/">Omarchy</a> with two wallpapers and a matching set of app icons.
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> · <a href="#wallpapers">Wallpapers</a> · <a href="#icons">Icons</a> · <a href="#customize">Customize</a>
+</p>
+
+<p align="center">
+  <img src="preview.png" width="100%" alt="Desktop preview with Maple, cream terminal text and a red active window border">
+</p>
+
+## Install
+
+```sh
+omarchy theme install https://github.com/Foxems/omarchy-anime-theme.git
+```
+
+Tested on Omarchy 4.6.1. This applies **Maple** and keeps your current icons.
+Back up any edits to an existing `anime` theme first. Omarchy replaces that folder when it installs.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## Wallpapers
+
+<p align="center">
+  <a href="backgrounds/1-maple.jpg"><img src="backgrounds/1-maple.jpg" width="49%" alt="Maple — a swordsman beneath a red maple"></a>
+  <a href="backgrounds/2-blossom.jpg"><img src="backgrounds/2-blossom.jpg" width="49%" alt="Blossom — a castle across the valley at sunset"></a>
+</p>
+
+**Maple** puts the figure in the middle of the screen. **Blossom** leaves the middle open, with the swordsman on the left and the castle on the right. Switch between them with `omarchy theme bg next`.
+
+## Icons
+
+The red sun sits in the same corner of every icon. There are 70 drawings, with aliases for apps that use different icon names across packages.
+
+<p align="center"><img src="assets/icons.png" width="84%" alt="Anime icon sheet with red suns, mountain silhouettes and black app symbols"></p>
+
+To add them, run the [icon installer](icons.sh) after installing the theme:
+
+```sh
+bash ~/.config/omarchy/themes/anime/icons.sh
+```
+
+It fills gaps with Omarchy's Papercraft icons and leaves an existing `anime` set alone. The icons stay selected when you change themes. Run `omarchy icons set original` to use each app's own artwork.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## Customize
+
+The red accent is `#ff6857`. Change it in [colors.toml](colors.toml) and [shell.toml](shell.toml), then run `omarchy theme set Anime`. If the bar looks transparent, `omarchy bar background opaque` shows the solid black bar from the preview. That preference applies to all themes.
+
+<details>
+<summary>Remove Anime</summary>
+
+Skip the two icon commands if you didn't install the set.
+
+```sh
+omarchy theme set "Tokyo Night"
+omarchy icons set original
+omarchy icons remove anime
+omarchy theme remove anime
+```
+
+</details>
+
+<p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a> · Desktop preview rendered with Omarchy</sub></p>

@@ -1,0 +1,107 @@
+[bar]
+background = "#121112"
+background-alpha = 1.0
+text = "#ffe7cf"
+active = "#ff6857"
+size-horizontal = 30
+size-vertical = 32
+scale-with-font = true
+
+[hyprland]
+active-border = "rgb(e43f30) rgb(ff7962) 45deg"
+active-border-foreground = "#ff7962"
+
+[controls]
+normal-color = "foreground"
+normal-fill-alpha = 0.06
+normal-border = "#c5aa97"
+normal-border-alpha = 0.5
+hover-cursor-color = "accent"
+hover-cursor-fill-alpha = 0.16
+hover-cursor-border = "#ff7962"
+hover-cursor-border-alpha = 0.85
+focus-color = "accent"
+focus-fill-alpha = 0.12
+focus-border = "#ff6857"
+focus-border-alpha = 1.0
+selected-color = "accent"
+selected-border = "#ff6857"
+selected-border-width = "1 1 1 3"
+selected-fill-alpha = 0.22
+pressed-color = "accent"
+pressed-fill-alpha = 0.26
+selection-fill-alpha = 0.35
+
+[popups]
+background = "#191718"
+background-alpha = 1.0
+text = "#ffe7cf"
+border = "#ff6857"
+border-width = 2
+
+[tooltip]
+background = "#191718"
+text = "#ffe7cf"
+border = "#ff6857"
+background-alpha = 1.0
+
+[notifications]
+background = "#191718"
+background-alpha = 1.0
+text = "#ffe7cf"
+border = "#ff6857"
+border-width = "1 1 1 5"
+countdown = "#ff7962"
+
+[launcher]
+background = "#191718"
+background-alpha = 1.0
+text = "#ffe7cf"
+border = "#ff6857"
+scrim = "#0d0c0d"
+scrim-alpha = 0.56
+selected-background = "#792721"
+selected-background-alpha = 1.0
+selected-text = "#fff6e9"
+selected-border = "#ff7962"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#191718"
+background-alpha = 1.0
+text = "#ffe7cf"
+border = "#ff6857"
+scrim = "#0d0c0d"
+scrim-alpha = 0.52
+selected-background = "#792721"
+selected-background-alpha = 1.0
+selected-text = "#fff6e9"
+selected-border = "#ff7962"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#191718"
+text = "#ffe7cf"
+accent = "#ff6857"
+border = "#ff6857"
+text-error = "#ff9986"
+border-error = "#ff7261"
+scrim = "#0d0c0d"
+scrim-alpha = 0.56
+
+[lock]
+background = "#121112"
+background-alpha = 0.96
+text = "#ffe7cf"
+placeholder = "#c5aa97"
+border = "#ff6857"
+border-active = "#ff7962"
+selection = "#ff6857"
+text-error = "#ff9986"
+border-error = "#ff7261"
+
+[image-picker]
+text = "#ffe7cf"
+selected-border = "#ff6857"
+unselected-border = "#ffe7cf"
+unselected-border-alpha = 0.45
