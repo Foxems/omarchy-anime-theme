@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="preview.png" width="100%" alt="Desktop preview with Maple, cream terminal text and a red active window border">
+  <img src="preview.png" width="100%" alt="Desktop mockup with Maple, a red-bordered terminal and the optional Anime dock icons">
 </p>
 
 ## Install
@@ -69,4 +69,4 @@ omarchy theme remove anime
 
 </details>
 
-<p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a> · Desktop preview rendered with Omarchy</sub></p>
+<p align="center"><sub>Theme by <a href="https://github.com/Foxems">Foxems</a> · Desktop mockup with the optional icons</sub></p>
